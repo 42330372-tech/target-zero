@@ -1,3 +1,4 @@
+
 # Flutter and Dart
 .dart_tool/
 .packages
@@ -7,13 +8,7 @@ build/
 .flutter-plugins
 .flutter-plugins-dependencies
 .metadata
-
-# Android local and generated files
-**/android/.gradle/
-**/android/local.properties
-**/android/key.properties
-**/android/*.keystore
-**/android/*.jks
+**/generated_plugin_registrant.dart
 
 # IDE and operating system
 .idea/
@@ -21,3 +16,43 @@ build/
 *.iml
 .DS_Store
 Thumbs.db
+
+# Android
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/*.keystore
+**/android/*.jks
+.gradle/
+
+# iOS and Xcode
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/DerivedData/
+**/ios/xcuserdata/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+
+# macOS
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/xcuserdata/
+
+# Windows
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# Linux
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/generated_plugins.cmake
+
+# Logs, temporary files, and coverage
+*.log
+*.swp
+*.pyc
+*.class
+.history/
+coverage/
